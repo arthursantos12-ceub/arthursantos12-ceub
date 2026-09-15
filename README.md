@@ -11,7 +11,7 @@ Sou um desenvolvedor em formação, interessado em criar soluções práticas e 
 
 ## Tecnologias e Ferramentas
 
-- Linguagens: Java, Python, JavaScript, C
+- Linguagens: Java, Python, JavaScript, C#
 - Desenvolvimento Web: HTML, CSS, React
 - Banco de Dados: MySQL, PostgreSQL
 - Ferramentas: Git, GitHub, VS Code
